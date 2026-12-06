@@ -36,6 +36,13 @@ node skill/run.js --claim <claim.json> --files <prescription_image_or_pdf> <bill
   ```
 - `--files <file1> [file2 ...]`: One or more local document paths (`.png`, `.jpg`, `.jpeg`, `.webp`, `.pdf`).
 
+## Quick Test (with included mock documents)
+You can test the skill immediately using the sample claim documents in `mock_documents/`:
+
+```bash
+node skill/run.js --claim mock_documents/all_cases.json --files mock_documents/prescriptions/TC001_prescription.png mock_documents/bills/TC001_bill.pdf
+```
+
 ## Output
 Prints a JSON object containing:
 - `decision`: `"APPROVED"` | `"REJECTED"` | `"PARTIAL"` | `"MANUAL_REVIEW"`
